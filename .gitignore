@@ -1,0 +1,64 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# ---------- IDE / editors ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---------- Data ----------
+# Ignore CSVs by default, but allow the bundled dataset through.
+*.csv
+!data/loan_approval_dataset.csv
+data/*.parquet
+data/*.xlsx
+data/*.json
+
+# ---------- Generated outputs ----------
+# Notebook-generated artefacts are committed under figures/.
+# Anything else generated locally is ignored.
+*.pdf
+!figures/*.pdf
+
+# ---------- Secrets ----------
+.env
+.env.local
+*.pem
+*.key
